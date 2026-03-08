@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "scenario_name": "test_allocation_001",
+    "version": "1.0",
+    "coordinate_frame": "env_continuous_float",
+    "distance_metric": "euclidean_3d_only"
+  },
+  "defaults": {
+    "type": "routine_collect",
+    "E": 0.0,
+    "L": 200.0,
+    "t_gen": 0.0
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "pos": [3.0, 3.0, 5.0],
+      "type": "life_rescue",
+      "E": 0.0,
+      "L": 80.0,
+      "t_gen": 0.0
+    },
+    {
+      "id": 2,
+      "pos": [8.0, 8.0, 2.0],
+      "type": "routine_collect",
+      "E": 0.0,
+      "L": 300.0,
+      "t_gen": 0.0
+    },
+    {
+      "id": 3,
+      "pos": [4.0, 4.0, 10.0],
+      "type": "life_rescue",
+      "E": 0.0,
+      "L": 100.0,
+      "t_gen": 35.0 
+    }
+  ]
+}

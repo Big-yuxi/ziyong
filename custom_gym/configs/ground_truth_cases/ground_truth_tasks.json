@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "scenario_name": "case_concentrated_001",
+    "version": "1.0",
+    "coordinate_frame": "env_continuous_float",
+    "distance_metric": "euclidean_3d_only",
+    "notes": "All positions are continuous float coordinates in the same internal env frame as UAV states. No altitude penalty; altitude is only part of 3D Euclidean distance and collision/occupancy."
+  },
+  "defaults": {
+    "type": "routine_collect",
+    "E": 0.0,
+    "L": 200.0,
+    "t_gen": 0.0
+  },
+  "tasks": [
+    {
+      "id": 1,
+      "pos": [4.2, 5.1, 0.0],
+      "type": "life_rescue",
+      "E": 0.0,
+      "L": 50.0,
+      "t_gen": 0.0
+    },
+    {
+      "id": 2,
+      "pos": [4.8, 4.9, 0.0],
+      "type": "life_rescue",
+      "E": 0.0,
+      "L": 50.0,
+      "t_gen": 0.0
+    },
+    {
+      "id": 3,
+      "pos": [6.3, 6.0, 0.0],
+      "type": "routine_collect",
+      "E": 0.0,
+      "L": 200.0,
+      "t_gen": 0.0
+    },
+
+    {
+      "id": 4,
+      "pos": [2.0, 8.5, 0.0],
+      "type": "routine_collect",
+      "E": 0.0,
+      "L": 200.0,
+      "t_gen": 30.0
+    }
+  ]
+}
